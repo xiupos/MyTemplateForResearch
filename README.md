@@ -33,6 +33,8 @@ just init
 cp -r tasks/00_pluto tasks/01_new_task
 just pluto
 # ... and open tasks/01_new_task/notebook.jl
+# ... or run it as a plain Julia script
+just run tasks/01_new_task/notebook.jl
 
 # Jupyter
 cp -r tasks/00_jupyter tasks/01_new_task

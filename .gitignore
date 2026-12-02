@@ -369,4 +369,8 @@ TSWLatexianTemp*
 .claude
 
 tasks/**/*.pdf
+tasks/**/outputs
 tasks/**/*.tex
+tasks/**/*.bib
+
+private/

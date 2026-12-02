@@ -6,6 +6,9 @@ julia:
 pluto:
   julia -e 'import Pluto; Pluto.run(auto_reload_from_file = true)'
 
+run notebook_path:
+  julia {{notebook_path}}
+
 test:
   julia --project -e 'using Pkg; Pkg.test()'
 
