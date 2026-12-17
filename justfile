@@ -1,4 +1,4 @@
-pandoc_flags := "-d article-ja"
+pandoc_flags := "-d article-ja -d overleaf"
 
 julia:
   julia --project
