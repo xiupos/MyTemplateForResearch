@@ -1,4 +1,4 @@
-pandoc_flags := "-d article-ja -d overleaf"
+pandoc_flags := "-d article-ja"
 
 julia:
   julia --project
@@ -21,7 +21,7 @@ pdf markdown_path:
 tex markdown_path:
   #!/usr/bin/env bash
   cd $(dirname {{markdown_path}})
-  pandoc {{pandoc_flags}} $(basename {{markdown_path}}) \
+  pandoc {{pandoc_flags}} -d overleaf $(basename {{markdown_path}}) \
     -o $(basename {{markdown_path}} .md).tex
 
 init:
