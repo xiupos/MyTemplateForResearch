@@ -4,6 +4,7 @@ julia:
   julia --project
 
 pluto:
+  if command -v pluto-cli >/dev/null; then exec pluto-cli start; fi
   julia -e 'import Pluto; Pluto.run(auto_reload_from_file = true)'
 
 run notebook_path:
